@@ -1,0 +1,182 @@
+{
+  "sourceLanguage": "en",
+  "version": "1.0",
+  "strings": {
+    "%@ rules": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ reglas"
+          }
+        }
+      }
+    },
+    "Add": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añadir"
+          }
+        }
+      }
+    },
+    "Ads and trackers are blocked in Safari and in apps that open web pages with Safari.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se bloquean anuncios y rastreadores en Safari y en las apps que abren webs con Safari."
+          }
+        }
+      }
+    },
+    "Allowed sites": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sitios permitidos"
+          }
+        }
+      }
+    },
+    "Filter lists": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Listas de filtros"
+          }
+        }
+      }
+    },
+    "Largo Ads": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Largo Anuncios"
+          }
+        }
+      }
+    },
+    "Largo Privacy": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Largo Privacidad"
+          }
+        }
+      }
+    },
+    "Lists are updated with each new version of the app.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las listas se actualizan con cada versión nueva de la app."
+          }
+        }
+      }
+    },
+    "No accounts, no telemetry and no network requests of its own. No “acceptable ads”.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin cuentas, sin telemetría y sin peticiones de red propias. Sin «anuncios aceptables»."
+          }
+        }
+      }
+    },
+    "Nothing is blocked on these sites or their subdomains.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En estos sitios y sus subdominios no se bloquea nada."
+          }
+        }
+      }
+    },
+    "Off": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desactivado"
+          }
+        }
+      }
+    },
+    "On": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activado"
+          }
+        }
+      }
+    },
+    "Source code (GPLv3)": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Código fuente (GPLv3)"
+          }
+        }
+      }
+    },
+    "That doesn't look like a website address.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eso no parece la dirección de una web."
+          }
+        }
+      }
+    },
+    "To turn them on, open **Settings → Apps → Safari → Extensions** and turn on Largo Ads and Largo Privacy.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para activarlos, abre **Ajustes → Apps → Safari → Extensiones** y activa Largo Anuncios y Largo Privacidad."
+          }
+        }
+      }
+    },
+    "To turn them on, open **Settings → Safari → Extensions** and turn on Largo Ads and Largo Privacy.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para activarlos, abre **Ajustes → Safari → Extensiones** y activa Largo Anuncios y Largo Privacidad."
+          }
+        }
+      }
+    },
+    "example.com": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ejemplo.com"
+          }
+        }
+      }
+    },
+    "Largo": {
+      "shouldTranslate": false
+    },
+    "Safari": {
+      "shouldTranslate": false
+    }
+  }
+}

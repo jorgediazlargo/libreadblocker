@@ -1,0 +1,21 @@
+{
+  "ads": {
+    "rules": 57547,
+    "network": 51491,
+    "cosmetic": 6056,
+    "skipped": {
+      "cosmetic:entity-domain": 61,
+      "regex:webkit": 17,
+      "document:not-host": 3
+    }
+  },
+  "privacy": {
+    "rules": 56554,
+    "network": 56553,
+    "cosmetic": 1,
+    "skipped": {
+      "regex:webkit": 7,
+      "option:method": 1
+    }
+  }
+}

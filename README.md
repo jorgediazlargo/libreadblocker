@@ -154,6 +154,34 @@ node scripts/store-images.ts   # regenerates the store screenshots 2–4 (en and
 `pnpm verify` uses the installed Chrome (`CHROME_PATH` to change it) and saves screenshots and a
 report in `.cache/verify/`.
 
+## iOS app
+
+`ios/` is an iPhone/iPad app with two Safari Content Blockers, turned on in **Settings → Apps →
+Safari → Extensions**, like AdGuard: **Largo Ads** (EasyList, the Adblock Warning Removal List and
+`filters/largo.txt`) and **Largo Privacy** (EasyPrivacy). They block requests and hide elements in
+Safari and in apps that open pages with Safari's view. Clean links, cookie banners and reader view
+are not part of it: Content Blockers can't run code.
+
+```bash
+pnpm update-lists --offline   # or without --offline to download the lists
+pnpm safari                   # ios/Rules/: converts the lists and compiles them with WebKit
+pnpm safari:e2e               # WebKit on macOS: blocks ads/trackers, hides elements, honors the allowlist (needs network)
+cd ios && xcodegen            # brew install xcodegen; then open Largo.xcodeproj
+```
+
+- **Format:** the same converter output as Chrome (`src/convert/`), turned into WebKit rules by
+  `src/safari/convert.ts`. WebKit's `url-filter` has no `|` or `{n}`, so `||host^` becomes
+  `^scheme://(sub.)?host[/:]` and a trailing `^` becomes `(sep.*)?$`; regexes WebKit can't read are
+  dropped (24). Safari allows 150,000 rules per Content Blocker; each one has ~57,000.
+- **Order matters:** `ignore-previous-rules` only cancels the rules above it, so each list goes
+  generic cosmetics → `$generichide` → site cosmetics → `$elemhide` → blocks → `@@` exceptions →
+  `$important` → `$document`.
+- **Allowed sites:** the app stores them in the App Group `group.com.jorgediazlargo.largo` and
+  reloads the blockers; each extension clones its bundled list and appends one
+  `ignore-previous-rules` rule with the sites (`*domain`, so subdomains too).
+- **Signing:** set `DEVELOPMENT_TEAM` in `ios/project.yml` to install on a device. The App Group
+  must be registered for that team.
+
 ## Chrome Web Store
 
 The listing text, permission justifications, privacy answers and images are in [`store/`](store/);

@@ -3,3 +3,5 @@ dist/
 .cache/
 *.zip
 .DS_Store
+ios/build/
+ios/Largo.xcodeproj/

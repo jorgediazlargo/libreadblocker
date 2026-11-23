@@ -1,0 +1,29 @@
+{
+  "blockers": [
+    {
+      "id": "ads",
+      "rules": 57547
+    },
+    {
+      "id": "privacy",
+      "rules": 56554
+    }
+  ],
+  "lists": [
+    {
+      "id": "easylist",
+      "name": "EasyList",
+      "version": "202611111006"
+    },
+    {
+      "id": "antiadblock",
+      "name": "Adblock Warning Removal List",
+      "version": "202611111002"
+    },
+    {
+      "id": "easyprivacy",
+      "name": "EasyPrivacy",
+      "version": "202611111006"
+    }
+  ]
+}

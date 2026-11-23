@@ -11,7 +11,9 @@
     "update-lists": "node scripts/update-lists.ts",
     "test": "node --test 'test/**/*.test.ts'",
     "typecheck": "tsc --noEmit",
-    "verify": "node scripts/verify.ts"
+    "verify": "node scripts/verify.ts",
+    "safari": "node scripts/safari.ts",
+    "safari:e2e": "swift scripts/safari-e2e.swift ios/Rules/ads/blockerList.json ios/Rules/privacy/blockerList.json"
   },
   "packageManager": "pnpm@12.18.0",
   "devDependencies": {
