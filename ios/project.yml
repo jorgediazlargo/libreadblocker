@@ -86,7 +86,7 @@ targets:
     templates: [ContentBlocker]
     templateAttributes:
       blocker: Ads
-      displayName: Largo Ads
+      displayName: Ads
     sources:
       - path: Rules/ads/blockerList.json
         buildPhase: resources
@@ -98,7 +98,7 @@ targets:
     templates: [ContentBlocker]
     templateAttributes:
       blocker: Privacy
-      displayName: Largo Privacy
+      displayName: Privacy
     sources:
       - path: Rules/privacy/blockerList.json
         buildPhase: resources

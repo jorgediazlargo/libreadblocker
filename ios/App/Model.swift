@@ -6,8 +6,10 @@ struct Blocker: Identifiable {
     let id: String
     let name: LocalizedStringResource
     var rules = 0
-    /// nil mientras no se sabe (o si Safari no responde).
+    /// nil mientras no se sabe.
     var enabled: Bool?
+    /// Safari no ha respondido (pasa en el Simulador, que no trae el servicio de Content Blockers).
+    var unknown = false
 
     var identifier: String { "\(Bundle.main.bundleIdentifier!).\(id)" }
 }
@@ -37,8 +39,8 @@ private struct RulesMeta: Decodable {
 @Observable
 final class Model {
     var blockers: [Blocker] = [
-        Blocker(id: "ads", name: "Largo Ads"),
-        Blocker(id: "privacy", name: "Largo Privacy"),
+        Blocker(id: "ads", name: "Ads"),
+        Blocker(id: "privacy", name: "Privacy"),
     ]
     var lists: [FilterList] = []
     var allowlist: [String] = Allowlist.load()
@@ -60,8 +62,14 @@ final class Model {
 
     func refreshState() async {
         for i in blockers.indices {
-            let state = try? await SFContentBlockerManager.stateOfContentBlocker(withIdentifier: blockers[i].identifier)
-            blockers[i].enabled = state?.isEnabled
+            do {
+                let state = try await SFContentBlockerManager.stateOfContentBlocker(withIdentifier: blockers[i].identifier)
+                blockers[i].enabled = state.isEnabled
+                blockers[i].unknown = false
+            } catch {
+                print("stateOfContentBlocker \(blockers[i].identifier): \(error)")
+                blockers[i].unknown = true
+            }
         }
     }
 

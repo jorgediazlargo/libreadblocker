@@ -22,6 +22,16 @@
         }
       }
     },
+    "Ads": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anuncios"
+          }
+        }
+      }
+    },
     "Ads and trackers are blocked in Safari and in apps that open web pages with Safari.": {
       "localizations": {
         "es": {
@@ -52,25 +62,8 @@
         }
       }
     },
-    "Largo Ads": {
-      "localizations": {
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Largo Anuncios"
-          }
-        }
-      }
-    },
-    "Largo Privacy": {
-      "localizations": {
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Largo Privacidad"
-          }
-        }
-      }
+    "Largo": {
+      "shouldTranslate": false
     },
     "Lists are updated with each new version of the app.": {
       "localizations": {
@@ -122,6 +115,19 @@
         }
       }
     },
+    "Privacy": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privacidad"
+          }
+        }
+      }
+    },
+    "Safari": {
+      "shouldTranslate": false
+    },
     "Source code (GPLv3)": {
       "localizations": {
         "es": {
@@ -142,22 +148,22 @@
         }
       }
     },
-    "To turn them on, open **Settings → Apps → Safari → Extensions** and turn on Largo Ads and Largo Privacy.": {
+    "To turn them on, open **Settings → Apps → Safari → Extensions** and turn on both Largo extensions.": {
       "localizations": {
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Para activarlos, abre **Ajustes → Apps → Safari → Extensiones** y activa Largo Anuncios y Largo Privacidad."
+            "value": "Para activarlos, abre **Ajustes → Apps → Safari → Extensiones** y activa las dos extensiones de Largo."
           }
         }
       }
     },
-    "To turn them on, open **Settings → Safari → Extensions** and turn on Largo Ads and Largo Privacy.": {
+    "To turn them on, open **Settings → Safari → Extensions** and turn on both Largo extensions.": {
       "localizations": {
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Para activarlos, abre **Ajustes → Safari → Extensiones** y activa Largo Anuncios y Largo Privacidad."
+            "value": "Para activarlos, abre **Ajustes → Safari → Extensiones** y activa las dos extensiones de Largo."
           }
         }
       }
@@ -171,12 +177,6 @@
           }
         }
       }
-    },
-    "Largo": {
-      "shouldTranslate": false
-    },
-    "Safari": {
-      "shouldTranslate": false
     }
   }
 }

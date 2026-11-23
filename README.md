@@ -156,9 +156,9 @@ report in `.cache/verify/`.
 
 ## iOS app
 
-`ios/` is an iPhone/iPad app with two Safari Content Blockers, turned on in **Settings → Apps →
-Safari → Extensions**, like AdGuard: **Largo Ads** (EasyList, the Adblock Warning Removal List and
-`filters/largo.txt`) and **Largo Privacy** (EasyPrivacy). They block requests and hide elements in
+`ios/` is an iPhone/iPad app with two Safari Content Blockers, “Largo — Ads” and “Largo — Privacy”, turned on in **Settings → Apps →
+Safari → Extensions**, like AdGuard: **Ads** (EasyList, the Adblock Warning Removal List and
+`filters/largo.txt`) and **Privacy** (EasyPrivacy). They block requests and hide elements in
 Safari and in apps that open pages with Safari's view. Clean links, cookie banners and reader view
 are not part of it: Content Blockers can't run code.
 

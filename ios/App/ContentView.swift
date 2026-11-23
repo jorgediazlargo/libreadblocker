@@ -37,6 +37,7 @@ struct ContentView: View {
                     switch b.enabled {
                     case true?: Label("On", systemImage: "checkmark.circle.fill").foregroundStyle(.green)
                     case false?: Label("Off", systemImage: "xmark.circle").foregroundStyle(.orange)
+                    case nil where b.unknown: Image(systemName: "questionmark.circle").foregroundStyle(.secondary)
                     case nil: ProgressView()
                     }
                 }
@@ -55,9 +56,9 @@ struct ContentView: View {
 
     private var settingsPath: LocalizedStringKey {
         if #available(iOS 18, *) {
-            "To turn them on, open **Settings → Apps → Safari → Extensions** and turn on Largo Ads and Largo Privacy."
+            "To turn them on, open **Settings → Apps → Safari → Extensions** and turn on both Largo extensions."
         } else {
-            "To turn them on, open **Settings → Safari → Extensions** and turn on Largo Ads and Largo Privacy."
+            "To turn them on, open **Settings → Safari → Extensions** and turn on both Largo extensions."
         }
     }
 
