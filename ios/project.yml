@@ -1,6 +1,6 @@
 # Proyecto de Xcode de la app de iOS. Se genera con XcodeGen (brew install xcodegen):
 #   cd ios && xcodegen
-# Para instalarla en un iPhone, pon tu Team ID en DEVELOPMENT_TEAM.
+# DEVELOPMENT_TEAM es el equipo personal de Jorge; cámbialo para firmar con otra cuenta.
 name: Largo
 options:
   bundleIdPrefix: com.jorgediazlargo
@@ -12,7 +12,7 @@ options:
 
 settings:
   base:
-    DEVELOPMENT_TEAM: ""
+    DEVELOPMENT_TEAM: A347JXLWKA
     CODE_SIGN_STYLE: Automatic
     MARKETING_VERSION: 0.1.0
     CURRENT_PROJECT_VERSION: 1
